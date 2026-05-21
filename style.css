@@ -118,3 +118,8 @@ nav ul li a {
         display: none;
     }
 }
+@media screen and (max-width:400px) {
+    .btn{
+        padding: 10px;
+    }
+}
